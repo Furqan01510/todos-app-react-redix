@@ -3,7 +3,9 @@ import todoReducer from "@/features/todos/todoSlice"
 
 export const store = configureStore({
   // REQUIRED
-  reducer: todoReducer,
+  reducer: {
+    todos: todoReducer
+  },
 
   // OPTIONAL
   middleware: (gDM) => gDM(),
@@ -13,3 +15,7 @@ export const store = configureStore({
   // enhancers: (defaultEnhancers) => [...defaultEnhancers] as const,
 
 })
+
+// 🔥 Required for TS
+export type RootState = ReturnType<typeof store.getState>;
+export type AppDispatch = typeof store.dispatch;

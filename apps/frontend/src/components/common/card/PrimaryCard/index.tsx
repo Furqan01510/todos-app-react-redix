@@ -1,3 +1,4 @@
+'use client '
 import React, { ReactNode } from 'react'
 
 interface PrimaryCardProps {
@@ -6,7 +7,7 @@ interface PrimaryCardProps {
 
 const PrimaryCard: React.FC<PrimaryCardProps> = ({ children }) => {
   return (
-    <div className='w-fit h-auto p-6 border border-gray-400 rounded-xl  flex flex-col gap-3'>
+    <div className='w-fit h-auto p-6 border border-gray-40 bg-white rounded-xl  flex flex-col gap-3'>
       {children}
     </div>
   )
